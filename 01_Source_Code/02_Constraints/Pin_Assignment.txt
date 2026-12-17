@@ -1,0 +1,7 @@
+Signal name	GPIO	       Physical pin	              Direction
+xor1	      GPIO18_IN	          PIN 9	                        Input
+xor2	      GPIO17_IN	          PIN 8	                        Input
+xor_led	      GPIO12_OUT	  PIN 3                       	Output
+xor_led_en    GPIO12_OE	          PIN 3	                        Output
+xnor1	      GPIO00_IN	          PIN 13	                Input
+xnor2	      GPIO01_IN	          PIN 14           	        Input
