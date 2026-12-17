@@ -142,19 +142,19 @@ The XOR output controls the first LED, and the XNOR output controls the second L
 ![Input 11](06_Hardware/xnor_11.jpg)
 ### XOR Combination 00
 
-![Input 00](06_Hardware/xor_00.jpg)
+![Input 00](06_Hardware/xor_00.jpeg)
 
 ### XOR Combination 01
 
-![Input 01](06_Hardware/xor_01.jpg)
+![Input 01](06_Hardware/xor_01.jpeg)
 
 ### XOR Combination 10
 
-![Input 10](06_Hardware/xor_10.jpg)
+![Input 10](06_Hardware/xor_10.jpeg)
 
 ### XOR Combination 11
 
-![Input 11](06_Hardware/xor_11.jpg)
+![Input 11](06_Hardware/xor_11.jpeg)
 
 ## YouTube Video Demonstration
 
