@@ -125,25 +125,40 @@ The XOR output controls the first LED, and the XNOR output controls the second L
 | 1 | 0 | ON | 1 | 0 | OFF |
 | 1 | 1 | OFF | 1 | 1 | ON |
 
-### Input Combination 00
+### XNOR Combination 00
 
-![Input 00](06_Hardware/Input_00.jpg)
+![Input 00](06_Hardware/xnor_00.jpg)
 
-### Input Combination 01
+### XNOR Combination 01
 
-![Input 01](06_Hardware/Input_01.jpg)
+![Input 01](06_Hardware/xnor_01.jpg)
 
-### Input Combination 10
+### XNOR Combination 10
 
-![Input 10](06_Hardware/Input_10.jpg)
+![Input 10](06_Hardware/xnor_10.jpg)
 
-### Input Combination 11
+### XNOR Combination 11
 
-![Input 11](06_Hardware/Input_11.jpg)
+![Input 11](06_Hardware/xnor_11.jpg)
+### XOR Combination 00
+
+![Input 00](06_Hardware/xor_00.jpg)
+
+### XOR Combination 01
+
+![Input 01](06_Hardware/xor_01.jpg)
+
+### XOR Combination 10
+
+![Input 10](06_Hardware/xor_10.jpg)
+
+### XOR Combination 11
+
+![Input 11](06_Hardware/xor_11.jpg)
 
 ## YouTube Video Demonstration
 
-[Watch Project Demonstration](INSERT_YOUTUBE_LINK)
+
 
 ## Applications
 
